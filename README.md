@@ -3,7 +3,6 @@
 Repository that tracks course assignments and accompanying training scripts.
 
 ## Structure
-
 - `Assigment 1/` – resources from the first assignment (unchanged).
 - `Assignment2/Assignmnt2.py` – comprehensive robustness training pipeline covering CIFAR-10, Fashion-MNIST, and ImageNet-100 for VGG16, ResNet18, ConvNeXt-Tiny, ViT-B/16, and an MLP baseline.
 
