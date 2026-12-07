@@ -1,5 +1,4 @@
 ﻿# Deep-Learning-Assignments
-
 Repository that tracks course assignments and accompanying training scripts.
 
 ## Structure
